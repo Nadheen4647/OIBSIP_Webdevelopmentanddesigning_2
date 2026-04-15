@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nadheen P | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#020617;
+    color:#fff;
+}
+
+/* Background */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,#38bdf8,#818cf8,#22c55e);
+    background-size:300% 300%;
+    animation:bgMove 10s infinite alternate;
+    opacity:0.08;
+    z-index:-1;
+}
+
+@keyframes bgMove{
+    0%{background-position:0%}
+    100%{background-position:100%}
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter:blur(10px);
+    z-index:100;
+}
+
+nav h2{color:#38bdf8}
+
+nav a{
+    margin-left:20px;
+    color:#aaa;
+    text-decoration:none;
+}
+nav a:hover{color:#fff}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero img{
+    width:140px;
+    border-radius:50%;
+    box-shadow:0 0 30px #38bdf8;
+}
+
+.hero h1{font-size:42px;margin-top:10px}
+.hero span{color:#38bdf8}
+.hero p{color:#aaa;margin:10px 0}
+
+.btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(135deg,#38bdf8,#818cf8);
+    color:white;
+}
+
+/* SECTION */
+section{
+    padding:80px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{text-align:center;margin-bottom:30px}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+}
+
+.skill{
+    background:#1e293b;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+/* PROJECTS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Nadheen</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="file:///C:/Users/yuvaraj/OneDrive/Desktop/nadheen.jpeg"
+         onerror="this.src='https://ui-avatars.com/api/?name=Nadheen+P'">
+
+    <h1>Hi, I'm <span>Nadheen</span></h1>
+    <p>Web Developer | Tech Enthusiast</p>
+    <button class="btn">Download Resume</button>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a motivated B.Tech Information Technology student at Dr. Mahalingam College of Engineering and Technology. 
+            I have a strong interest in web development and enjoy building creative, user-friendly applications. 
+            I am passionate about learning new technologies and improving my problem-solving skills. 
+            I aim to grow as a skilled software developer and contribute to innovative projects.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>10th (SSLC)</h3>
+            <p>Marks: 395 / 500</p>
+            <p>Percentage: 79%</p>
+            <p>Year: 2022</p>
+        </div>
+
+        <div class="card">
+            <h3>12th (HSC)</h3>
+            <p>Marks: 444 / 600</p>
+            <p>Percentage: 74%</p>
+            <p>Year: 2024</p>
+        </div>
+
+        <div class="card">
+            <h3>College</h3>
+            <p>Degree: B.Tech</p>
+            <p>Department: Information Technology</p>
+            <p>College: Dr. Mahalingam College of Engineering and Technology</p>
+            <p>Status: Currently Studying</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>ICU Monitor</h3>
+            <p>IoT-based patient monitoring system.</p>
+        </div>
+
+        <div class="card">
+            <h3>Depression Detection</h3>
+            <p>AIML model to detect Depression.</p>
+        </div>
+
+        <div class="card">
+            <h3>Chatbot</h3>
+            <p>AI chatbot for smart interactions.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Nadheen P
+</footer>
+
+</body>
+</html>
